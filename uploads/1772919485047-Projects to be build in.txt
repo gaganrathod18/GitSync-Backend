@@ -1,0 +1,11 @@
+Projects to be build in feb and march 
+
+
+1. Festora
+2. GitSync
+3. CleanIndia
+4. Techaurex
+5. Cloud related
+6. DevSecOps -2
+7. ML - 3
+8. FSD - campus placement
